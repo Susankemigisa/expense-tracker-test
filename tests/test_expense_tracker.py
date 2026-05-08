@@ -91,23 +91,6 @@ class TestProvidedTests:
 
 
 # ---------------------------------------------------------------------------
-# Your tests — add at least 5 tests below
-# ---------------------------------------------------------------------------
-
-class TestMyTests:
-    def setup_method(self):
-        self.tracker = ExpenseTracker()
-
-    # TODO: write your tests here
-    # Think about cases like:
-    #  - What happens with decimal amounts (e.g. 9.99)?
-    #  - What does get_summary look like when there are no transactions?
-    #  - What if None is passed as an argument?
-    #  - Are transactions returned in the order they were added?
-    #  - Does filtering by 'income' only return income transactions?
-
-
-# ---------------------------------------------------------------------------
 # Additional tests
 # ---------------------------------------------------------------------------
 
