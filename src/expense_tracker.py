@@ -8,6 +8,10 @@ class ExpenseTracker:
         self._transactions = []
         self._next_id = 1
 
+        # ------------------------------------------------------------------
+    # Validation helpers — called early in every public method
+    # ------------------------------------------------------------------
+
     def _validate_amount(self, amount):
         if not isinstance(amount, (int, float)) or isinstance(amount, bool):
             raise ValueError(f"amount must be a number, got {type(amount).__name__!r}")
